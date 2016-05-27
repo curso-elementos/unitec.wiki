@@ -20,7 +20,7 @@ Maven sirve para
 
 * a. Un framework
 * b. Una plataforma
-* c. Tecnolgía para aplicarse a una arquitectura emrpesarial
+* c. Tecnolgía para aplicarse a una arquitectura empresarial
 * d. Un conjunto de bibliotecas que conforman un proyecto empresarial
 
  Las siguientes son conocidas como capa de negocios
@@ -30,7 +30,7 @@ Maven sirve para
 * c Transaccional y Persistencia
 * d Persistencia y Controller
 
-  La capa de generar las vistas es
+  La capa para generar las vistas es
 
 * a Model
 * b View
